@@ -27,3 +27,7 @@
 * Sry Vathanak
 * សៀន ផាសិទ្ធ
 
+## Language Support 
+
+* English 
+
