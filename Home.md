@@ -1,12 +1,12 @@
 # Feature
 
-1. Users can add new purchase order
+1. Users can create new account
 
-2. Users can create new account
+2. Users can Log In 
 
-3. Users can Log In
+3. User can create new password 
 
-4. User can create new password
+4. Users can add new purchase order
 
 5. Users can add new product
 
@@ -14,19 +14,16 @@
 
 7. Users can Update an Delete product
 
-8. Users can update stock items
-
-9. 
+8. Users can update stock item
 
 ## Tools
 
-1. Provide the tools for user to add and delete product
-
- * C#
 
 ## Function
 
+
 ## Feature type
+
 
 ## Usage
 
@@ -48,4 +45,8 @@
 ## Language Support 
 
 * English 
+
+## Technology
+
+* C#
 
