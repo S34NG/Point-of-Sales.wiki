@@ -1,9 +1,14 @@
 # Feature
 
-1. Provide the tools for user to add and delete product
+1. Users can add new purchase order
+
+2. Users can create new account
+
+3. Users can Log In
 
 ## Tools
 
+1. Provide the tools for user to add and delete product
  * C#
 
 ## Function
