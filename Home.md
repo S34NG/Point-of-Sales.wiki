@@ -30,17 +30,17 @@
 * Users can Log In and create a new account
 ![Login Page](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Screenshot%202022-08-03%20193811.png)
 
-- User create new password
+* User create new password
 - ![Create new password](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Create%20new%20account.png)
 
-- Users can add new purchase
+* Users can add new purchase
 ![Create new purchase](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Add%20new%20purchase%20product.png)
 
--Product dashboard
+* Product dashboard
 
 ![Product Dashboard](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Product%20Dashboard.png)
 
-- Users can Update and Delete product
+* Users can Update and Delete product
 ![Update product](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Update%20product.png)
 
 
