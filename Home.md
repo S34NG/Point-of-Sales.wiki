@@ -37,10 +37,10 @@
 -Product dashboard
 ![Product Dashboard](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Product%20Dashboard.png)
 - Users can add new product
-- Users can update product
-![Update product](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Update%20product.png)
 - Users can Update and Delete product
-- Users can update the stock item
+![Update product](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Update%20product.png)
+
+
 
 ## Feature type
 
