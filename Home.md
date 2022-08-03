@@ -28,7 +28,7 @@
 # Feature
 
 - Users can create a new account
-[[![Log in page](wiki_image/Screenshot 2022-08-03 193811.png)](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Screenshot%202022-08-03%20193811.png)](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Create%20new%20account.png)
+(https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Create%20new%20account.png)
 
 - Users can Log In 
 - User create new password
