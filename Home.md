@@ -32,11 +32,13 @@
 
 - User create new password
 - ![Create new password](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Create%20new%20account.png)
+
+- Users can add new purchase
 ![Create new purchase](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Add%20new%20purchase%20product.png)
 
 -Product dashboard
 ![Product Dashboard](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Product%20Dashboard.png)
-- Users can add new product
+
 - Users can Update and Delete product
 ![Update product](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Update%20product.png)
 
