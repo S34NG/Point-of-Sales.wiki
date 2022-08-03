@@ -27,7 +27,7 @@
 
 # Feature
 
-- Users can - Users can Log In and create a new account
+- Users can Log In and create a new account
 ![Login Page](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Screenshot%202022-08-03%20193811.png)
 
 - User create new password
@@ -37,6 +37,7 @@
 ![Create new purchase](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Add%20new%20purchase%20product.png)
 
 -Product dashboard
+
 ![Product Dashboard](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Product%20Dashboard.png)
 
 - Users can Update and Delete product
