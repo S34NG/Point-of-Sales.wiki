@@ -28,8 +28,7 @@
 # Feature
 
 - Users can create a new account
-(https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Create%20new%20account.png)
-
+![Login Page](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Screenshot%202022-08-03%20193811.png)
 - Users can Log In 
 - User create new password
 - ![Create new password](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Create%20new%20account.png)
