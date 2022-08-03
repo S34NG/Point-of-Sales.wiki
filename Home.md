@@ -33,7 +33,7 @@
 - Users can Log In 
 - User create new password
 - ![Create new password](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Create%20new%20account.png)
-- Users can add a new purchase order
+![Create new purchase](https://github.com/S34NG/Point-of-Sales/blob/main/wiki_image/Add%20new%20purchase%20product.png)
 
 - Users can add new product
 - Users can edit product
